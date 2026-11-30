@@ -66,5 +66,5 @@ modules:
     sources:
       - type: git
         url: https://github.com/yshurik/ynotbit.git
-        tag: v0.8.3
-        commit: bd810977e407fef6c22e803f7c03a1ba7b48d4f0
+        tag: v0.8.4
+        commit: 54d74628ac066644663806f236f1cdd437601c8f
